@@ -270,7 +270,7 @@ def plot(curves, gains, modes):
                 g.spines[sp].set_visible(False)
             g.set_xlabel("Time (min)")
             if j == 0:
-                g.set_ylabel("Gain of ReSIDS, nodes\nprotected (points)")
+                g.set_ylabel("Gain of ReSIDS, nodes\nprotected (percentage points)")
             a = ax[j]
             for key, lab, c, ls, lw, z in sel:
                 pts = curves.get((d, tr, key))
